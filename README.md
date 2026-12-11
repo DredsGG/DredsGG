@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  Building real products across full-stack development, AI automation and creative technology.
+  Building real products across full-stack development and AI automation.
 </p>
 
 <p align="center">
-  React · TypeScript · Next.js · Node.js · Python · AI/LLMs · Three.js/WebGL
+  React · TypeScript · Next.js · Node.js · Python · AI/LLMs
 </p>
 
 <p align="center">
@@ -26,35 +26,15 @@
 
 I build digital products across front end, back end, APIs, automation and AI-assisted workflows.
 
-My core stack includes **React, TypeScript, Next.js, Node.js and Python**, with additional work around **LLMs, AI automation, Three.js and WebGL**.
+My core stack includes **React, TypeScript, Next.js, Node.js and Python**, with additional work around **LLMs and AI automation**.
 
 I'm especially interested in the point where engineering, product thinking and interface quality meet. My background in **Graphic Design** gives me a strong visual and usability perspective while building software.
-
-Much of my current work happens inside real products whose source code is private. This profile shows those products, their technical scope and the decisions behind them, plus smaller tools I build end to end with their source code public.
-
----
-
-## Selected products
-
-### Jarvis
-
-An Obsidian plugin focused on workflow, knowledge management and AI-assisted automation.
-
-I actively develop and use Jarvis in my own workflow, working on its architecture, integrations and automation flows using **TypeScript, Node.js and APIs**.
-
-Because I use the product myself, its development is continuously driven by real problems around knowledge organization, productivity and AI-assisted workflows.
-
-**Focus:** Plugin architecture · Knowledge management · AI automation · Workflow systems
-
-**Stack:** TypeScript · Node.js · APIs
-
-> Source code is private.
 
 ---
 
 ## Side projects & tools
 
-Smaller tools I designed and built end to end, with the source code public. Each one has its own README, architecture notes and tests.
+Smaller tools I designed and built, each with its own README. Source code is public unless noted.
 
 ### Browser extensions
 
@@ -65,7 +45,7 @@ Smaller tools I designed and built end to end, with the source code public. Each
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/pokeidle-piloto/main/extension/icons/icon-128.png" width="40" alt="PokeIdle Piloto" /></td>
-    <td><a href="https://github.com/DredsGG/pokeidle-piloto"><strong>PokeIdle Piloto</strong></a><br/>Autopilot for a browser game: market radar, hunt optimizer and daily routine behind a budget vault, a circuit breaker and a hardened command allow-list.<br/><sub>JavaScript · Manifest V3 · WebSocket · Node tests</sub></td>
+    <td><a href="https://github.com/DredsGG/pokeidle-piloto"><strong>PokeIdle Piloto</strong></a><br/>Autopilot for a browser game, built with Allan Hert on top of his Radar do Mercado and /hunt extensions: market radar, hunt optimizer and daily routine behind a budget vault, a circuit breaker and a hardened command allow-list.<br/><sub>JavaScript · Manifest V3 · WebSocket · Node tests</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/salva-stories/main/extension/icons/icon-128.png" width="40" alt="Salva Stories" /></td>
@@ -73,15 +53,15 @@ Smaller tools I designed and built end to end, with the source code public. Each
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/plateia/main/extension/icons/128.png" width="40" alt="Plateia" /></td>
-    <td><a href="https://github.com/DredsGG/plateia"><strong>Plateia</strong></a><br/>Twitch and Kick companion: claims the channel-points chest and Drops by itself, and a multi-live room that keeps you in every chat while 2 lives earn points in rotation.<br/><sub>JavaScript · Manifest V3 · Chrome, Edge, Brave, Opera GX, Firefox · Twitch GQL</sub></td>
+    <td><a href="https://github.com/DredsGG/plateia"><strong>Plateia</strong></a><br/>Twitch and Kick companion: claims Drops and the Twitch points chest by itself, and a multi-live room where 2 lives at a time earn points and, on Twitch, you stay in every chat.<br/><sub>JavaScript · Manifest V3 · Chrome, Edge, Brave, Opera GX · Twitch GQL</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/maratona/main/extension/icons/icon-128.png" width="40" alt="Maratona" /></td>
-    <td><a href="https://github.com/DredsGG/maratona"><strong>Maratona</strong></a><br/>Crunchyroll on autopilot: presses the player's own Skip Intro, Skip Credits and Next episode buttons, and puts a watched-% ring on every show in your queue that glows when a new episode drops.<br/><sub>JavaScript · Manifest V3 · Chrome, Edge, Brave, Opera GX, Firefox · Shadow DOM · Playwright + Selenium E2E</sub></td>
+    <td><a href="https://github.com/DredsGG/maratona"><strong>Maratona</strong></a><br/>Crunchyroll on autopilot: presses the player's own Skip Intro, Skip Credits and Next episode buttons, and puts a watched-% ring on every show in your queue that glows when a new episode drops.<br/><sub>JavaScript · Manifest V3 · Chrome, Edge, Brave, Opera GX · Shadow DOM · Playwright E2E</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/sobrevida/main/extension/icons/icon-128.png" width="40" alt="Sobrevida" /></td>
-    <td><a href="https://github.com/DredsGG/sobrevida"><strong>Sobrevida</strong></a><br/>Helper for the fan game PokéSurvivor: pick your starter before the personality quiz and get exactly that one, then let the auto farm play runs, claim missions, pull gacha and buy upgrades, always off the leaderboard.<br/><sub>JavaScript · Manifest V3 · Chrome, Edge, Brave, Opera GX, Firefox · MAIN-world content script · Playwright + Selenium E2E</sub></td>
+    <td><a href="https://github.com/DredsGG/sobrevida"><strong>Sobrevida</strong></a><br/>Helper for the fan game PokéSurvivor: pick your starter before the personality quiz and get exactly that one, then let the auto farm play runs, claim missions, pull gacha and buy upgrades, always off the leaderboard.<br/><sub>JavaScript · Manifest V3 · Chrome, Edge, Brave, Opera GX · MAIN-world content script · Playwright E2E</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/sintonia/main/extension/icons/icon-128.png" width="40" alt="Sintonia" /></td>
@@ -91,14 +71,14 @@ Smaller tools I designed and built end to end, with the source code public. Each
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/brasa/main/extension/icons/icon-128.png" width="40" alt="Brasa" /></td>
     <td><a href="https://github.com/DredsGG/brasa"><strong>Brasa</strong></a><br/>A cleaner TikTok on your computer: no ads, LIVE or shop videos in the feed, a streak keeper for the chats you choose, video download with sound and auto scroll, with no account and no server.<br/><sub>JavaScript · Manifest V3 · Shadow DOM · Playwright tests</sub></td>
   </tr>
-  </table>
+</table>
 
 ### Windows apps
 
 <table>
   <tr>
     <td width="56" align="center"><img src="https://raw.githubusercontent.com/DredsGG/covil/main/docs/icon.png" width="40" alt="Covil" /></td>
-    <td><a href="https://github.com/DredsGG/covil"><strong>Covil</strong></a><br/>Our own Discord for our group of friends: servers, text chat, roles, voice calls with noise suppression and screen sharing up to 1440p 60 fps. Download the Windows app and you're in.<br/><sub>JavaScript · Electron · LiveKit (WebRTC)</sub></td>
+    <td><a href="https://github.com/DredsGG/covil"><strong>Covil</strong></a><br/>Our own Discord for our group of friends: servers, text chat, roles, voice calls with noise suppression and screen sharing up to 1440p 60 fps. With an invite, download the Windows app and you're in.<br/><sub>JavaScript · Electron · LiveKit (WebRTC) · server private</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/ciranda/main/ui/ciranda-256.png" width="40" alt="Ciranda" /></td>
@@ -125,11 +105,7 @@ Smaller tools I designed and built end to end, with the source code public. Each
 
 ### AI & automation
 
-LLMs · AI-assisted workflows · Automation · Multi-agent systems
-
-### Creative development
-
-Three.js · WebGL
+LLMs · AI-assisted workflows · Automation
 
 ---
 
@@ -161,7 +137,7 @@ That experience still influences how I build products today, particularly around
 
 ## Beyond the code
 
-I've also worked across **healthcare, real estate, retail and business environments**.
+I've also worked across **pet care, real estate, retail and business environments**.
 
 Those experiences gave me direct exposure to customers, operations, sales, communication and practical problems outside a purely technical environment.
 
