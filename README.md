@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  Building real products across full-stack development, AI automation and creative technology.
+  Building real products across full-stack development and AI automation.
 </p>
 
 <p align="center">
-  React · TypeScript · Next.js · Node.js · Python · AI/LLMs · Three.js/WebGL
+  React · TypeScript · Next.js · Node.js · Python · AI/LLMs
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 I build digital products across front end, back end, APIs, automation and AI-assisted workflows.
 
-My core stack includes **React, TypeScript, Next.js, Node.js and Python**, with additional work around **LLMs, AI automation, Three.js and WebGL**.
+My core stack includes **React, TypeScript, Next.js, Node.js and Python**, with additional work around **LLMs and AI automation**.
 
 I'm especially interested in the point where engineering, product thinking and interface quality meet. My background in **Graphic Design** gives me a strong visual and usability perspective while building software.
 
@@ -120,12 +120,6 @@ Smaller tools I designed and built, each with its own README. Source code is pub
 
 ---
 
-## Previous work
-
-**CliniTosa**: co-founded a multi-tenant SaaS for veterinary clinics with grooming services, on the product and business side. The project is archived and its source code is private.
-
----
-
 ## Other work & ventures
 
 ### NOW! Imóveis
@@ -167,11 +161,7 @@ My involvement in this initiative is **non-technical and separate from the softw
 
 ### AI & automation
 
-LLMs · AI-assisted workflows · Automation · Multi-agent systems
-
-### Creative development
-
-Three.js · WebGL
+LLMs · AI-assisted workflows · Automation
 
 ---
 
@@ -203,7 +193,7 @@ That experience still influences how I build products today, particularly around
 
 ## Beyond the code
 
-I've also worked across **healthcare, real estate, retail and business environments**.
+I've also worked across **pet care, real estate, retail and business environments**.
 
 Those experiences gave me direct exposure to customers, operations, sales, communication and practical problems outside a purely technical environment.
 
