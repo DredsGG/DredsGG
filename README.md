@@ -18,8 +18,6 @@
   <a href="https://x.com/andrefleckm">X</a>
   ·
   <a href="https://www.behance.net/dreds">Behance</a>
-  ·
-  <a href="https://desenrola.app">Desenrola</a>
 </p>
 
 ---
@@ -37,28 +35,6 @@ Much of my current work happens inside real products whose source code is privat
 ---
 
 ## Selected products
-
-### Desenrola
-
-<p>
-  <a href="https://desenrola.app">
-    <img src="./assets/desenrola-preview.png" alt="Desenrola product preview" width="100%" />
-  </a>
-</p>
-
-An AI-assisted conversation product designed to help users respond with better context instead of starting from scratch every time.
-
-The product works with conversation screenshots, generates multiple response options, supports tone and context refinement, and maintains individual history for each contact.
-
-I work directly on its development and evolution across **software, product decisions, UX and practical AI integration**.
-
-**Focus:** Full-stack product development · AI-assisted workflows · Context systems · UX
-
-<a href="https://desenrola.app"><strong>View live product →</strong></a>
-
-<a href="https://github.com/DredsGG/desenrola"><strong>View product case study →</strong></a>
-
----
 
 ### CliniTosa
 
@@ -143,10 +119,6 @@ Smaller tools I designed and built end to end, with the source code public. Each
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/ciranda/main/ui/ciranda-256.png" width="40" alt="Ciranda" /></td>
     <td><a href="https://github.com/DredsGG/ciranda"><strong>Ciranda</strong></a><br/>Windows player that turns a folder and every subfolder into one queue of photos and videos, in order or deck-style shuffle.<br/><sub>Python · PySide6 · libmpv · C launcher</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/rogue-legend-piloto/main/docs/icon.png" width="40" alt="Rogue Legend Piloto" /></td>
-    <td><a href="https://github.com/DredsGG/rogue-legend-piloto"><strong>Rogue Legend Piloto</strong></a> <sub>· beta, in development</sub><br/>Screen bot for a mobile game on PC: OCR and computer vision to read the screen, strict rules so it only claims free rewards.<br/><sub>Python · OpenCV · RapidOCR · pywebview</sub></td>
   </tr>
 </table>
 
