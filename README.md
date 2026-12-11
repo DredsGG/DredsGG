@@ -36,22 +36,6 @@ Much of my current work happens inside real products whose source code is privat
 
 ## Selected products
 
-### CliniTosa
-
-A multi-tenant SaaS platform for pet-care businesses.
-
-I contribute across the stack, working with **React and TypeScript** on the front end, **Node.js and Python** on the back end, REST APIs, front-end/back-end integration and multi-tenant application architecture.
-
-The project involves interconnected technical and business requirements inside a real operational product.
-
-**Focus:** Full-stack development · REST APIs · Multi-tenant architecture · Product engineering
-
-**Stack:** React · TypeScript · Node.js · Python
-
-> Source code and product interface are private.
-
----
-
 ### Jarvis
 
 An Obsidian plugin focused on workflow, knowledge management and AI-assisted automation.
