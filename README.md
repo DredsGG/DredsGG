@@ -44,10 +44,6 @@ Smaller tools I designed and built, each with its own README. Source code is pub
     <td><a href="https://github.com/DredsGG/midas"><strong>Midas</strong></a><br/>Duolingo autopilot: lesson and story solvers plus an Auto Grind that takes the whole path to Legendary, with an in-page HUD.<br/><sub>JavaScript · Manifest V3 · React fiber · Shadow DOM</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/pokeidle-piloto/main/extension/icons/icon-128.png" width="40" alt="PokeIdle Piloto" /></td>
-    <td><a href="https://github.com/DredsGG/pokeidle-piloto"><strong>PokeIdle Piloto</strong></a><br/>Autopilot for a browser game, built with Allan Hert on top of his Radar do Mercado and /hunt extensions: market radar, hunt optimizer and daily routine behind a budget vault, a circuit breaker and a hardened command allow-list.<br/><sub>JavaScript · Manifest V3 · WebSocket · Node tests</sub></td>
-  </tr>
-  <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/salva-stories/main/extension/icons/icon-128.png" width="40" alt="Salva Stories" /></td>
     <td><a href="https://github.com/DredsGG/salva-stories"><strong>Salva Stories</strong></a><br/>Saves the Instagram story on screen: photos at original resolution, videos with sound, DASH tracks muxed in the browser.<br/><sub>JavaScript · Manifest V3 · fMP4 · Playwright E2E</sub></td>
   </tr>
@@ -58,10 +54,6 @@ Smaller tools I designed and built, each with its own README. Source code is pub
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/maratona/main/extension/icons/icon-128.png" width="40" alt="Maratona" /></td>
     <td><a href="https://github.com/DredsGG/maratona"><strong>Maratona</strong></a><br/>Crunchyroll on autopilot: presses the player's own Skip Intro, Skip Credits and Next episode buttons, and puts a watched-% ring on every show in your queue that glows when a new episode drops.<br/><sub>JavaScript · Manifest V3 · Chrome, Edge, Brave, Opera GX · Shadow DOM · Playwright E2E</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/sobrevida/main/extension/icons/icon-128.png" width="40" alt="Sobrevida" /></td>
-    <td><a href="https://github.com/DredsGG/sobrevida"><strong>Sobrevida</strong></a><br/>Helper for the fan game PokéSurvivor: pick your starter before the personality quiz and get exactly that one, then let the auto farm play runs, claim missions, pull gacha and buy upgrades, always off the leaderboard.<br/><sub>JavaScript · Manifest V3 · Chrome, Edge, Brave, Opera GX · MAIN-world content script · Playwright E2E</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/sintonia/main/extension/icons/icon-128.png" width="40" alt="Sintonia" /></td>
@@ -77,11 +69,7 @@ Smaller tools I designed and built, each with its own README. Source code is pub
 
 <table>
   <tr>
-    <td width="56" align="center"><img src="https://raw.githubusercontent.com/DredsGG/covil/main/docs/icon.png" width="40" alt="Covil" /></td>
-    <td><a href="https://github.com/DredsGG/covil"><strong>Covil</strong></a><br/>Our own Discord for our group of friends: servers, text chat, roles, voice calls with noise suppression and screen sharing up to 1440p 60 fps. With an invite, download the Windows app and you're in.<br/><sub>JavaScript · Electron · LiveKit (WebRTC) · server private</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/ciranda/main/ui/ciranda-256.png" width="40" alt="Ciranda" /></td>
+    <td width="56" align="center"><img src="https://raw.githubusercontent.com/DredsGG/ciranda/main/ui/ciranda-256.png" width="40" alt="Ciranda" /></td>
     <td><a href="https://github.com/DredsGG/ciranda"><strong>Ciranda</strong></a><br/>Windows player that turns a folder and every subfolder into one queue of photos and videos, in order or deck-style shuffle.<br/><sub>Python · PySide6 · libmpv · C launcher</sub></td>
   </tr>
 </table>
