@@ -38,7 +38,7 @@ Each project has its own repo, README, install steps and versioned releases.
 <table>
   <tr>
     <td width="56" align="center"><img src="https://raw.githubusercontent.com/DredsGG/midas/main/extension/images/icon-128.png" width="40" alt="Midas" /></td>
-    <td><a href="https://github.com/DredsGG/midas"><strong>Midas</strong></a>&nbsp;&nbsp;<a href="https://chromewebstore.google.com/detail/ccjfchpfhheolphfceicpcflonpddiao"><img src="https://img.shields.io/badge/Chrome_Web_Store-available-4285F4?logo=googlechrome&logoColor=white" alt="Midas on the Chrome Web Store" /></a><br/>Duolingo autopilot: lesson and story solvers plus an Auto Grind that takes the whole path to Legendary, with an in-page HUD.<br/><sub>JavaScript · Manifest V3 · React fiber · Shadow DOM</sub></td>
+    <td><a href="https://github.com/DredsGG/midas"><strong>Midas</strong></a>&nbsp;&nbsp;<a href="https://chromewebstore.google.com/detail/ccjfchpfhheolphfceicpcflonpddiao"><img src="https://img.shields.io/badge/Chrome_Web_Store-available-4285F4?logo=googlechrome&logoColor=white" alt="Midas on the Chrome Web Store" /></a><br/>Duolingo autopilot: lesson and story solvers plus an Auto Grind that runs every node on your path to Legendary, with an in-page HUD.<br/><sub>JavaScript · Manifest V3 · React fiber · Shadow DOM</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/salva-stories/main/extension/icons/icon-128.png" width="40" alt="Salva Stories" /></td>
@@ -50,7 +50,7 @@ Each project has its own repo, README, install steps and versioned releases.
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/brasa/main/extension/icons/icon-128.png" width="40" alt="Brasa" /></td>
-    <td><a href="https://github.com/DredsGG/brasa"><strong>Brasa</strong></a><br/>A cleaner TikTok on your computer: no ads, LIVE or Shop posts in the feed, a streak keeper for the chats you choose, video download with sound and auto scroll, with no account and no server.<br/><sub>JavaScript · Manifest V3 · Shadow DOM · Playwright tests</sub></td>
+    <td><a href="https://github.com/DredsGG/brasa"><strong>Brasa</strong></a><br/>A cleaner TikTok on your computer: removes ads, LIVE and Shop posts from the feed, and adds a streak keeper for the chats you choose, video download with sound and auto scroll. No account, no server.<br/><sub>JavaScript · Manifest V3 · Shadow DOM · Playwright tests</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="https://raw.githubusercontent.com/DredsGG/maratona/main/extension/icons/icon-128.png" width="40" alt="Maratona" /></td>
@@ -62,9 +62,9 @@ Each project has its own repo, README, install steps and versioned releases.
   </tr>
 </table>
 
-<sub>Midas runs on Chrome; the others on Chrome, Edge, Brave and Opera GX.</sub>
+<sub>Salva Stories, Sintonia, Brasa, Maratona and Plateia also run on Edge, Brave and Opera GX.</sub>
 
-### Windows apps
+### Windows app
 
 <table>
   <tr>
@@ -77,9 +77,9 @@ Each project has its own repo, README, install steps and versioned releases.
 
 ## How I ship
 
-- **Releases are built by CI, not by hand.** In all seven repos, publishing a `vX.Y.Z` tag runs a GitHub Actions workflow that builds the ready-to-install zip (plus a Windows installer for Ciranda) from that exact tag and attaches it to the release.
+- **Releases are built by CI, not by hand.** In all seven repos, publishing the release for a `vX.Y.Z` tag runs a GitHub Actions workflow that builds the ready-to-install zip (plus a Windows installer for Ciranda) from that exact tag and attaches it to the release.
 - **Downloads you can check.** Sintonia, Brasa and Maratona releases also carry a `SHA256SUMS.txt`: `sha256sum -c SHA256SUMS.txt`.
-- **Tested headless in CI.** Sintonia, Brasa and Maratona run Playwright tests against real Chromium on Linux runners; Salva Stories runs its Node test suite there too.
+- **Tested headless in CI.** Sintonia, Brasa and Maratona run Playwright tests against real Chromium on Linux runners; Salva Stories runs its Node checks there too.
 - **Plain-language docs.** Every README says what the tool does and how to install it, step by step.
 
 ---
@@ -95,9 +95,9 @@ Each project has its own repo, README, install steps and versioned releases.
 **Languages:** JavaScript · Python · Rust · TypeScript  
 **Front end:** React · Next.js  
 **Back end:** Node.js · REST APIs · API integration  
-**Browser:** Manifest V3 extensions · Shadow DOM · Playwright  
-**Desktop:** Rust · Slint · PySide6 · libmpv  
-**Delivery:** Git · GitHub Actions
+**Browser:** Manifest V3 extensions · Shadow DOM  
+**Desktop:** PySide6 · libmpv · Rust + Slint (rewrite in progress)  
+**Delivery:** Git · GitHub Actions · Playwright
 
 ---
 
